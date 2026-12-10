@@ -1,7 +1,7 @@
 Karina-s-happy-birthday-website
 Just a Website i Spend Too Much Time on For a Retard! xD
 
-Website Link: https://david48075.github.io/Karina-s-happy-birthday-website/
+Website Link: https://david48075.github.io/Karina-s-birthday-webiste/
 
 I also wanted to say that no AI was used in making this website. It was a small gift for a friend, so I wanted to make the whole thing from scratch. That way, it feels a bit more personal, I guess, than using AI.
 
