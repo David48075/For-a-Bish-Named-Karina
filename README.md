@@ -2,6 +2,7 @@ Karina-s-happy-birthday-website
 Just a Website i Spend Too Much Time on For a Retard! xD
 
 Website Link: https://david48075.github.io/For-a-Bish-Named-Karina/
+
 I also wanted to say that no AI was used in making this website. It was a small gift for a friend, so I wanted to make the whole thing from scratch. That way, it feels a bit more personal, I guess, than using AI.
 
 I did a lot of research while making this website, and I was also learning the concept of the Document Object Model, since I need it to make interactive websites.
